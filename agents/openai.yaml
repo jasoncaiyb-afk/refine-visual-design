@@ -1,0 +1,4 @@
+interface:
+  display_name: "视觉设计去 AI 味"
+  short_description: "调整网页与产品界面的阅读层级、分组和配色，减少模板感与重复装饰"
+  default_prompt: "用 $refine-visual-design 审阅当前设计，保留已认可的方向，调整最影响阅读和操作的地方。"
